@@ -1,0 +1,45 @@
+{
+  "name": "calculator-marine",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "start:dev": "copy .\\src\\config\\.env.development .env && vite",
+    "start:prod": "copy .\\src\\config\\.env.production .env && vite",
+    "start:dev-mac": "cp ./src/config/.env.development .env && vite",
+    "start:prod-mac": "cp ./src/config/.env.production .env && vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:unit": "vitest",
+    "test:e2e": "start-server-and-test preview http://localhost:4173 'cypress run --e2e'",
+    "test:e2e:dev": "start-server-and-test 'vite dev --port 4173' http://localhost:4173 'cypress open --e2e'"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "apexcharts": "^4.3.0",
+    "axios": "^1.7.9",
+    "jspdf": "^2.5.1",
+    "pdf-lib": "^1.17.1",
+    "pinia": "^2.2.4",
+    "vee-validate": "^4.12.8",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "vue-shepherd": "^4.1.0",
+    "vue-toastification": "^2.0.0-rc.5",
+    "vue3-apexcharts": "^1.5.3"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "@vitejs/plugin-vue-jsx": "^3.1.0",
+    "@vue/test-utils": "^2.4.5",
+    "cypress": "^13.7.2",
+    "jsdom": "^24.0.0",
+    "start-server-and-test": "^2.0.3",
+    "vite": "^5.2.8",
+    "vite-plugin-vuetify": "^2.0.3",
+    "vitest": "^1.4.0",
+    "vuetify": "^3.6.4"
+  }
+}
