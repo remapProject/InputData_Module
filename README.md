@@ -1,17 +1,13 @@
-# Input Data Module - Versión 1.0.9
+# Input Data Module - Version 2.1.9
 
-Este proyecto está dividido en dos módulos principales: **Front-end** y **Back-end**, ambos configurados para el desarrollo y despliegue.
+This project is implemented for the Input Data Module Tools of the ReMAP Project.
+It is developed by [Luz Marina Pulido Santiago](https://github.com/lm106). 
 
-## Tecnologías Principales
+
+## Stack Technologies
 
 - **Front-end:** Vite + Vue.js 3
-- **Back-end:** Node.js + TypeScript
-
-Ambos módulos utilizan variables de entorno configuradas para desarrollo y producción.
-
----
-
-## Librerías Utilizadas
+- **Back-end:** Node.js (Express.js) + TypeScript
 
 ### Front-end
 
@@ -20,26 +16,26 @@ Ambos módulos utilizan variables de entorno configuradas para desarrollo y prod
   - `vue-router`: ^4.3.0
   - `pinia`: ^2.2.4
   
-- **Estilo y Diseño:**
+- **Style and Design:**
   - `@mdi/font`: ^7.4.47
   - `vuetify`: ^3.6.4
   - `vite-plugin-vuetify`: ^2.0.3
 
-- **Gráficas y Visualizaciones:**
+- **Charts and Visualizations:**
   - `apexcharts`: ^4.3.0
   - `vue3-apexcharts`: ^1.5.3
 
-- **Validación:**
+- **Validation:**
   - `vee-validate`: ^4.12.8
 
-- **PDF y Archivos:**
+- **PDF and Files:**
   - `jspdf`: ^2.5.1
   - `pdf-lib`: ^1.17.1
 
-- **Notificaciones:**
+- **Notifications:**
   - `vue-toastification`: ^2.0.0-rc.5
 
-- **HTTP y Utilidades:**
+- **HTTP and Utilities:**
   - `axios`: ^1.7.9
 
 - **Testing:**
@@ -47,7 +43,7 @@ Ambos módulos utilizan variables de entorno configuradas para desarrollo y prod
   - `cypress`: ^13.7.2
   - `vitest`: ^1.4.0
 
-- **Tours y Guías:**
+- **Tours and Guides:**
   - `vue-shepherd`: ^4.1.0
 
 ### Back-end
@@ -55,47 +51,47 @@ Ambos módulos utilizan variables de entorno configuradas para desarrollo y prod
 - **Core:**
   - `express`: ^4.19.2
 
-- **Bases de Datos:**
+- **Databases:**
   - `mongoose`: ^8.9.4
 
-- **Gestíon de Archivos:**
+- **File Management:**
   - `multer`: ^1.4.5-lts.1
 
-- **PDF y Presentaciones:**
+- **PDF and Presentations:**
   - `canvas`: ^2.11.2
   - `pptxgenjs`: ^3.12.0
 
-- **Excel y Compresión:**
+- **Excel and Compression:**
   - `exceljs`: ^4.4.0
   - `jszip`: ^3.10.1
 
-- **Seguridad:**
+- **Security:**
   - `jsonwebtoken`: ^9.0.2
 
-- **Correo Electrónico:**
+- **Email:**
   - `nodemailer`: ^6.9.16
   - `@aws-sdk/client-ses`: ^3.734.0
 
-- **Programación de Tareas:**
+- **Task Scheduling:**
   - `node-cron`: ^3.0.3
 
-- **Utilidades:**
+- **Utilities:**
   - `dotenv`: ^16.4.5
   - `cors`: ^2.8.5
 
 ---
 
-## Configuración y Ejecución
+## Setup and Execution
 
 ### Front-end
 
-#### Configuración del Proyecto
+#### Project Setup
 
 ```sh
 npm install
 ```
 
-#### Ejecución en Desarrollo
+#### Development Execution
 
 **Windows:**
 
@@ -109,7 +105,7 @@ npm run start:dev
 npm run start:dev-mac
 ```
 
-#### Compilación para Producción
+#### Production Build
 
 ```sh
 npm run build
@@ -129,7 +125,7 @@ npm run test:unit
 npm run test:e2e
 ```
 
-#### Previsualización de Producción
+#### Production Preview
 
 ```sh
 npm run preview
@@ -139,52 +135,52 @@ npm run preview
 
 ### Back-end
 
-#### Configuración del Proyecto
+#### Project Setup
 
 ```sh
 cd ./backend/
 npm install
 ```
 
-#### Ejecución en Desarrollo
+#### Development Execution
 
 ```sh
 npm run dev
 ```
 
-#### Compilación para Producción
+#### Production Build
 
 ```sh
 npm run build
 ```
 
-#### Inicio en Producción
+#### Production Start
 
 ```sh
 npm start
 ```
 
-#### Conexión a la Base de Datos
+#### Database Connection
 
-El back-end se conecta a una base de datos MongoDB utilizando la librería `mongoose`. Asegúrate de configurar correctamente las variables de entorno para establecer la conexión.
-
----
-
-## Variables de Entorno
-
-- En el back-end, existe un archivo `backend/.env.example` que contiene un ejemplo de las variables de entorno necesarias para configurar el proyecto. Copia este archivo a `.env` y rellena los valores adecuados.
+The backend connects to a MongoDB database using the `mongoose` library. Make sure to properly configure the environment variables to establish the connection.
 
 ---
 
-## Notas Adicionales
+## Environment Variables
 
-- Configura tus variables de entorno en los archivos correspondientes:
-  - Front-end: `src/config/.env.development` y `src/config/.env.production`.
-  - Back-end: `.env` en la carpeta `backend`.
-
-- Asegúrate de utilizar Node.js v18.20.3 para evitar problemas de compatibilidad.
+- In the backend, there is a `backend/.env.example` file that contains an example of the environment variables needed to configure the project. Copy this file to `.env` and fill in the appropriate values.
 
 ---
 
-Para cualquier duda o problema, consulta la documentación de las librerías utilizadas o contacta al equipo de desarrollo.
+## Additional Notes
+
+- Configure your environment variables in the corresponding files:
+  - Front-end: `src/config/.env.development` and `src/config/.env.production`.
+  - Back-end: `.env` in the `backend` folder.
+
+- Make sure to use Node.js v18.20.3 to avoid compatibility issues.
+
+---
+
+For any questions or issues, please consult the documentation of the libraries used or contact the development team.
 
